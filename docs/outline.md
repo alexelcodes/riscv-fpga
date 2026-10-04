@@ -49,7 +49,7 @@ Template rules: max 3 heading levels (1, 1.1, 1.1.1); no single subchapter (2.1 
 - Hardware: PYNQ-Z2, display
 
 **Notes**
-- 
+- Simulation on macOS (Apple Silicon): GHDL 6.0.0 (LLVM backend), Surfer 0.7.0 waveform viewer (2026-10-04)
 
 ## 4 Design and implementation
 
