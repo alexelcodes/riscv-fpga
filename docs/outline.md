@@ -60,7 +60,7 @@ Template rules: max 3 heading levels (1, 1.1, 1.1.1); no single subchapter (2.1 
 - FPGA integration: constraints, clock, I/O, display
 
 **Notes**
-- 
+- ALU v1: 32-bit, add/sub only, combinational, `rtl/alu.vhd` (2026-10-05)
 
 ## 5 Verification
 
@@ -71,7 +71,7 @@ Template rules: max 3 heading levels (1, 1.1, 1.1.1); no single subchapter (2.1 
 - Bugs found and how they were fixed
 
 **Notes**
-- 
+- ALU testbench: self-checking (assert + report), 6 vectors incl. negative numbers, all pass; waveform checked in Surfer (2026-10-05)
 
 ## 6 Results
 
