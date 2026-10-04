@@ -1,0 +1,40 @@
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Editors ----------
+.vscode/
+*.swp
+
+# ---------- Build output (Vivado project, simulation) ----------
+build/
+
+# ---------- Vivado ----------
+.Xil/
+*.jou
+*.log
+*.str
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.gen/
+*.ip_user_files/
+*.srcs/
+*.xpr
+*.bit
+*.ltx
+
+# ---------- GHDL / simulation ----------
+*.o
+*.cf
+*.ghw
+*.vcd
+*.fst
+
+# ---------- RISC-V software build ----------
+*.elf
+*.bin
+*.hex
+*.dump
